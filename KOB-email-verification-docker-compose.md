@@ -10,7 +10,7 @@ _____________________________________________
 
 # KOB-email-verification-docker-compose
 
-## email-verifier-agent:
+## container 1:email-verifier-agent:
 
 bcgovimages/aries-cloudagent
  image : https://hub.docker.com/r/bcgovimages/aries-cloudagent
@@ -21,7 +21,7 @@ aries-cloudagent-container github : https://github.com/bcgov/aries-cloudagent-co
 
 _____________________________________________
 
-## email-verifier-service
+## container 2:email-verifier-service
 
  email-verifier-service docker image : ?
 
@@ -29,7 +29,7 @@ _____________________________________________
 
 _____________________________________________
 
-## email-verifier-postgres:
+## container 3:email-verifier-postgres:
 
 email-verifier-postgres docker image : https://hub.docker.com/_/postgres
 
@@ -37,7 +37,7 @@ email-verifier-postgres docker image : https://hub.docker.com/_/postgres
 
 _____________________________________________
 
-## djfarrelly/maildev
+## container 4:djfarrelly/maildev
 
 djfarrelly/maildev docker image : https://hub.docker.com/r/djfarrelly/maildev
 
