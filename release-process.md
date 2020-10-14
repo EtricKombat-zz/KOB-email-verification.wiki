@@ -2,8 +2,10 @@
 
 Pre-requisite : 
 
-Create 2 branches
+**Create 2 branches**
+
 EtricKombat/dist brnach pull from asa1997/dist
+
 EtricKombat/test branch pull from asa1997/test
 
 
