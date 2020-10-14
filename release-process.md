@@ -12,8 +12,11 @@ EtricKombat/test branch pull from asa1997/test
 
 ## Step 1 : 
 
-/bin/dopublish.sh version
-/bin/release.sh version
+Try out the listed commands
+
+        ./bin/dopublish.sh [version -tag]
+        ./bin/release.sh [version -tag]
+
 ___________________________
 
 2. templat file ???!
