@@ -1,16 +1,16 @@
 # KOB-email-verification release process
 
-Pre-requisite : 
-
-**Create 2 branches**
-
-EtricKombat/dist brnach pull from asa1997/dist
-
-EtricKombat/test branch pull from asa1997/test
 
 
+## Step 1 : Create 2 branches
 
-## Step 1 : 
+-EtricKombat/dist brnach pull from asa1997/dist
+
+-EtricKombat/test branch pull from asa1997/test
+
+
+
+## Step 2 : 
 
 Try out the listed commands
 
